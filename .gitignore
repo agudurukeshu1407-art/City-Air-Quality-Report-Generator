@@ -1,0 +1,20 @@
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow the example file
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Streamlit secrets
+.streamlit/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
